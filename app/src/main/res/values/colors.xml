@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#7C4DFF</color>
+    <color name="brand_accent">#FE2C55</color>
+    <color name="brand_cyan">#25F4EE</color>
+
+    <color name="screen_top">#0D1021</color>
+    <color name="screen_bottom">#1D1238</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_secondary">#C8CEE8</color>
+    <color name="white_dim">#939BBD</color>
+    <color name="card_background">#1C223D</color>
+    <color name="input_background">#11162B</color>
+    <color name="stroke_color">#38406B</color>
+
+    <color name="subtitle_original">#F3F5FF</color>
+    <color name="subtitle_translated">#FFE082</color>
+    <color name="subtitle_bg_base">#0B0E1A</color>
+
+    <color name="status_idle_gray">#6B7280</color>
+    <color name="status_live_red">#FE2C55</color>
+    <color name="status_ok_green">#22C55E</color>
+
+    <!-- Material 3 theme palette -->
+    <color name="md_theme_primary">#A78BFA</color>
+    <color name="md_theme_on_primary">#2E1065</color>
+    <color name="md_theme_primary_container">#5B21B6</color>
+    <color name="md_theme_on_primary_container">#F3E8FF</color>
+    <color name="md_theme_secondary">#25F4EE</color>
+    <color name="md_theme_on_secondary">#042F2E</color>
+    <color name="md_theme_secondary_container">#115E59</color>
+    <color name="md_theme_on_secondary_container">#CCFBF1</color>
+    <color name="md_theme_tertiary">#F472B6</color>
+    <color name="md_theme_on_tertiary">#500724</color>
+    <color name="md_theme_error">#F87171</color>
+    <color name="md_theme_on_error">#450A0A</color>
+    <color name="md_theme_background">#0D1021</color>
+    <color name="md_theme_on_background">#F3F4FF</color>
+    <color name="md_theme_surface">#161B33</color>
+    <color name="md_theme_on_surface">#F3F4FF</color>
+    <color name="ic_launcher_background">#14102B</color>
+</resources>

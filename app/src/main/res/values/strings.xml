@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiveTranslate</string>
+    <string name="app_title">LiveTranslate Official</string>
+    <string name="app_subtitle">ترجمة فورية من تيك توك لايف ويوتيوب — تظهر فوق شاشتك</string>
+    <string name="status_stopped">التطبيق متوقف — اضغط ابدأ</string>
+    <string name="status_running">الزر العائم يعمل الآن</string>
+    <string name="status_listening">يستمع ويترجم الآن…</string>
+    <string name="source_language">لغة الصوت الأصلية</string>
+    <string name="target_language">الترجمة إلى</string>
+    <string name="audio_source">مصدر الالتقاط الصوتي</string>
+    <string name="start_overlay">تشغيل الزر العائم</string>
+    <string name="stop_overlay">إيقاف التطبيق</string>
+    <string name="open_tiktok">افتح تيك توك</string>
+    <string name="open_youtube">افتح يوتيوب</string>
+    <string name="speak_now">🔊 نطق الترجمة</string>
+    <string name="clear_all">مسح</string>
+</resources>

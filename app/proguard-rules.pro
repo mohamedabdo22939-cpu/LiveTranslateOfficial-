@@ -1,0 +1,3 @@
+-keep class com.google.mlkit.** { *; }
+-keepattributes Signature, InnerClasses, EnclosingMethod
+-dontwarn org.slf4j.**
